@@ -257,6 +257,16 @@ kbd { font: 500 12px/1 var(--mono); padding: 4px 6px; border-radius: 4px; border
 .project:hover .shot img { transform: scale(1.03); }
 .scan { position: absolute; left: 0; right: 0; top: -30%; height: 30%; background: linear-gradient(180deg, transparent, rgba(0, 255, 157, .14), transparent); opacity: 0; pointer-events: none; }
 .project:hover .scan { opacity: 1; animation: scan 1.8s linear infinite; }
+/* A trailer in place of a screenshot: the cover, a play button, and the player's own controls once it plays. */
+.shot-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; object-fit: contain; cursor: pointer; }
+.trailer-play { position: absolute; left: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px;
+  font: 600 13px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--neon); background: rgba(5, 11, 16, .72);
+  border: 1px solid var(--neon); border-radius: 999px; box-shadow: 0 0 22px rgba(0, 255, 157, .28); backdrop-filter: blur(6px);
+  transition: transform .25s var(--ease), background .25s var(--ease), opacity .25s var(--ease); }
+.trailer-play svg { width: 22px; height: 22px; padding: 5px; border-radius: 50%; background: var(--neon); fill: #041015; box-sizing: content-box; }
+.trailer-play:hover { transform: scale(1.05); background: rgba(0, 255, 157, .14); }
+.trailer-len { color: var(--muted); font-weight: 500; }
+.shot-video.playing .trailer-play { opacity: 0; pointer-events: none; }
 .project-body { padding: 30px 38px 34px 16px; }
 .project.featured.reverse .project-body { padding: 30px 16px 34px 38px; }
 .project-meta { display: flex; justify-content: space-between; font: 500 12px var(--mono); letter-spacing: .12em; }
@@ -415,6 +425,9 @@ kbd { font: 500 12px/1 var(--mono); padding: 4px 6px; border-radius: 4px; border
   .g-ring { width: 46px; height: 46px; }
   .project-grid { grid-template-columns: 1fr; }
   .shot { margin: 12px; }
+  .trailer-play { left: 8px; bottom: 8px; gap: 7px; padding: 6px 11px 6px 6px; font-size: 10px; box-shadow: 0 0 14px rgba(0, 255, 157, .25); }
+  .trailer-play svg { width: 12px; height: 12px; padding: 4px; }
+  .trailer-len { display: none; }
   .project-body, .project.featured.reverse .project-body { padding: 6px 18px 24px; }
   .project.card .project-body { padding: 18px 18px 22px; }
   .also { padding: 20px 18px; }

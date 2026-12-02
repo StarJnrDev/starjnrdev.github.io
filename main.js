@@ -151,10 +151,28 @@
     cursor.remove();
   }
 
+  // ---------- Trailer ----------
+  // The cover and a play button first; the player's controls once it plays; back to the cover when it ends.
+  $$('.shot-video').forEach((box) => {
+    const video = box.querySelector('video');
+    const play = box.querySelector('.trailer-play');
+    if (!video || !play) return;
+    video.controls = false;
+    const start = () => {
+      box.classList.add('playing');
+      video.controls = true;
+      video.play().catch(() => { box.classList.remove('playing'); });
+    };
+    play.addEventListener('click', start);
+    video.addEventListener('click', () => { if (!box.classList.contains('playing')) start(); });
+    video.addEventListener('ended', () => { box.classList.remove('playing'); video.controls = false; video.load(); });
+  });
+
   // ---------- Project tilt ----------
   if (finePointer && !reduceMotion) {
     $$('[data-tilt]').forEach((card) => {
       card.addEventListener('pointermove', (e) => {
+        if (card.querySelector('.playing')) { card.style.transform = ''; return; } // still while a video plays
         const r = card.getBoundingClientRect();
         const px = (e.clientX - r.left) / r.width - 0.5;
         const py = (e.clientY - r.top) / r.height - 0.5;
