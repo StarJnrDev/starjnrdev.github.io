@@ -1,0 +1,11 @@
+The people in AI City (these files) are made from two kits by Quaternius:
+
+- Universal Base Characters (Standard)
+- Universal Animation Library (Standard)
+
+Both kits are free and released under CC0 1.0 Universal (public domain):
+https://creativecommons.org/publicdomain/zero/1.0/
+https://quaternius.com
+
+AI City trimmed them for the web: fewer animations, smaller textures, and unused data removed.
+The clothes are drawn on in the city's own shader.

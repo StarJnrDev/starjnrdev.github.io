@@ -1,0 +1,13 @@
+Aircraft and two-wheelers for AI City (public/transport.js, public/life.js), from Poly Pizza (poly.pizza):
+
+Public domain (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/):
+  helicopter-kazuma.glb      "Helicopter" by kazuma, https://poly.pizza/m/EQJ2MECUbx
+  motorbike-alicecassie.glb  "Cartoony Purple Motorcycle" by AliceCassie, https://poly.pizza/m/j20srJUjpB
+
+Creative Commons Attribution 3.0 (CC-BY 3.0, https://creativecommons.org/licenses/by/3.0/), by jeremy:
+  airplane-jeremy.glb    "Airplane" by jeremy, https://poly.pizza/m/9Ev6pklkSYp
+  helicopter-jeremy.glb  "Helicopter" by jeremy, https://poly.pizza/m/eb7b31pjGtQ
+  scooter-jeremy.glb     "Scooter" by jeremy, https://poly.pizza/m/aQ_Us04oiz1
+  bicycle-jeremy.glb     "Bicycle" by jeremy, https://poly.pizza/m/axc03j3xKfz
+  dumptruck-jeremy.glb   "Dump truck" by jeremy, https://poly.pizza/m/1BpGYg14QGD
+Changes: scaled to real sizes, recoloured in the game; the rotors are spun in the game.
