@@ -18,6 +18,7 @@ The portfolio of **Ayeni Oluwaferanmi Micheal**, a software engineer in AI evalu
 
 | Project | What it does |
 | --- | --- |
+| [AI City](https://starjnrdev.github.io/ai-city/) | A living 3D city where AI agents and people live together (a showcase: a recorded day, replayed) |
 | [tracelens](https://tracelens-app.vercel.app/) | See what your AI coding agents actually did: session logs and run bundles, compared side by side |
 | [promptcheck](https://github.com/StarJnrDev/promptcheck) | Regression tests for LLM prompts, ready for CI |
 | [repo-hub](https://repo-hub-app.vercel.app/) | Scout open-source repos and design fair, hard benchmark tasks for AI coding agents |

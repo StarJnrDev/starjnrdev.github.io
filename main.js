@@ -347,6 +347,7 @@
     { group: 'Projects', label: 'tracelens: live demo', hint: 'AI agent log viewer', run: open('https://tracelens-app.vercel.app/') },
     { group: 'Projects', label: 'promptcheck: live site', hint: 'LLM regression tests', run: open('https://promptcheck-app.vercel.app/') },
     { group: 'Projects', label: 'seqcast: live tool', hint: 'Agent run-length forecast', run: open('https://seqcast.vercel.app/?demo') },
+    { group: 'Projects', label: 'AI City: live showcase', hint: '3D city for AI agents', run: open('https://starjnrdev.github.io/ai-city/') },
     { group: 'Projects', label: 'repo-hub: live demo', hint: 'Benchmark task design', run: open('https://repo-hub-app.vercel.app/?demo') },
     { group: 'Projects', label: 'repo-doctor: live demo', hint: 'GitHub profile audit', run: open('https://repo-doctor-app.vercel.app/') },
     { group: 'Projects', label: 'nuban-check: live demo', hint: 'NUBAN validator', run: open('https://nuban-check.vercel.app/') },
