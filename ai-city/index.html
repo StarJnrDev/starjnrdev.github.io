@@ -16,7 +16,6 @@
   <script type="module" src="app.js"></script>
 </head>
 <body class="game">
-  <!-- The city full (L6): a friendly line instead of an error. -->
   <div id="full" class="full-screen" role="status" aria-live="polite" hidden><div class="full-card"><div class="full-mark"></div><h1>AI City is full right now</h1><p id="full-text">You are in line. We'll bring you in as soon as there is room.</p></div></div>
   <header class="top">
     <div class="brand"><span class="mark"></span>AI&nbsp;CITY</div>
@@ -87,7 +86,6 @@
       <div id="joystick" class="joystick" hidden><div class="knob"></div></div>
       <div id="play-help" class="play-help" role="note" hidden></div>
       <div id="home-prompt" class="home-prompt" role="status" aria-live="polite" hidden></div>
-      <!-- Talking (chat): a comic balloon beside your own person to type into, with who hears you and what was just said. -->
       <div id="chat-pop" class="chat-pop" role="dialog" aria-label="Talk to the people near you" hidden>
         <div class="chat-head"><span class="chat-title">💬 Say something</span><span id="chat-near" class="chat-near"></span><button type="button" id="chat-close" class="chat-close" aria-label="Close (Esc)">×</button></div>
         <ol id="chat-log" class="chat-log" aria-live="polite"></ol>
