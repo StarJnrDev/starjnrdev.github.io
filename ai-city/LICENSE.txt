@@ -1,0 +1,41 @@
+AI City
+Copyright (c) 2026 Ayeni Oluwaferanmi Micheal (StarJnrDev). All rights reserved.
+
+PROPRIETARY AND CONFIDENTIAL
+
+AI City, including its source code, documentation, game design, rules, quests,
+storylets, artwork, models made for it, recordings, trailers, data and every
+build of it, including the public showcase (together, "the Software"), is the
+property of the copyright holder. No licence to it is granted, by implication or
+otherwise, except as written below.
+
+Without the copyright holder's prior written permission, you may not:
+
+  1. copy, reproduce or download the Software, in whole or in part;
+  2. share, publish, distribute, sublicense, sell, rent, lend or host it, or make
+     it available to anyone else;
+  3. modify, adapt, translate or make derivative works of it;
+  4. reverse engineer, decompile, de-obfuscate or disassemble it, except to the
+     extent the applicable law allows this despite this limitation;
+  5. use it, or any part of it, to train, fine-tune or evaluate machine-learning
+     models, or to build a competing product;
+  6. remove or change this notice.
+
+Viewing the public showcase at https://starjnrdev.github.io/ai-city/ in a web
+browser, for personal viewing only, is permitted. Making it viewable grants no
+other right.
+
+Anyone given access to the Software (for example as a collaborator) may use it
+only for the purpose agreed with the copyright holder, must keep it
+confidential, and must not keep copies once that purpose ends.
+
+Third-party components keep their own licences, which this notice does not
+change: three.js, the Model Context Protocol SDK, zod and QuickJS (MIT), and the
+3D models credited in public/models/*/LICENSE.txt (CC0 and CC-BY 3.0).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE.
+
+For permission to use the Software, contact the copyright holder through
+https://starjnrdev.github.io.
